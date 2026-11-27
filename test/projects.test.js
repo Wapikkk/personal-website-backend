@@ -6,7 +6,6 @@ const app = require('../src/app');
 let server;
 let baseUrl;
 
-// Port 0 = sistem memilih port kosong, jadi tidak bentrok dengan server dev.
 before((t, done) => {
   server = app.listen(0, () => {
     baseUrl = `http://localhost:${server.address().port}`;
